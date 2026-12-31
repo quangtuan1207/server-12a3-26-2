@@ -1,0 +1,51 @@
+{
+  "version": "26.2.1",
+  "updated_at": "2026-12-31 23:00",
+  "notes": "Bo 56 Mod Chuan 26.2 + JEI 15 Mon Tet 3D + Font Viet Bitmap + Ao Dai Ultra HD + Phao Nem Tet!",
+  "server_name": "✦ SERVER 12A3 TẾT 26.2 ✦",
+  "server_ip": "stallion-underfoot.tun.ply.gg",
+  "minecraft_version": "26.2",
+  "fabric_version": "0.20.1",
+  "base_modpack": {
+    "file": "MOD_CLIENT_12A3_26_2.zip",
+    "sha1": "ffded162f850f7fe6dfdac7d63d8321d83266e37",
+    "size": 157887357,
+    "min_jar_count": 50,
+    "url": "https://github.com/quangtuan1207/server-12a3-26-2/releases/download/mods-v1/MOD_CLIENT_12A3_26_2.zip"
+  },
+  "resource_pack": {
+    "file": "GoiTaiNguyen_12A3_26_2.zip",
+    "sha1": "050e2a203d6a68cabf318ad1c0468b5fcfc59f04",
+    "size": 4208591,
+    "url": "https://github.com/quangtuan1207/server-12a3-26-2/releases/download/mods-v1/GoiTaiNguyen_12A3_26_2.zip"
+  },
+  "mods": [
+    {
+      "file": "[ADMIN]_MenuAdmin12A3_2.0.0_26.2.jar",
+      "sha1": "9312c6dc1dc89c6bbef73888c95c6a9e680179eb",
+      "size": 19130,
+      "url": "https://github.com/quangtuan1207/server-12a3-26-2/releases/download/mods-v1/ADMIN_MenuAdmin12A3_2.0.0_26.2.jar"
+    },
+    {
+      "file": "[TIEN_ICH]_DoDenNangCap12A3_2.0.0_26.2.jar",
+      "sha1": "1349df468b5ee1bc5ba8b6d255e087e540bca26d",
+      "size": 1114931,
+      "url": "https://github.com/quangtuan1207/server-12a3-26-2/releases/download/mods-v1/TIEN_ICH_DoDenNangCap12A3_2.0.0_26.2.jar"
+    },
+    {
+      "file": "[TIEN_ICH]_VietHoa12A3_2.0.0_26.2.jar",
+      "sha1": "7a20e4b5a31b89aa13c0788f4a76051053d42711",
+      "size": 48966,
+      "url": "https://github.com/quangtuan1207/server-12a3-26-2/releases/download/mods-v1/TIEN_ICH_VietHoa12A3_2.0.0_26.2.jar"
+    },
+    {
+      "file": "[TV_NHAC]_Nhac12A3_LiquidGlass_2.0.0_26.2.jar",
+      "sha1": "c2a6129cdeed61a3760e147f730c44119df9a5d8",
+      "size": 141347,
+      "url": "https://github.com/quangtuan1207/server-12a3-26-2/releases/download/mods-v1/TV_NHAC_Nhac12A3_LiquidGlass_2.0.0_26.2.jar"
+    }
+  ],
+  "remove_mods": [
+    "[CLIENT]_HoldMyItems_HoldMyItems-6.0.1-fabric-mc26.2.jar"
+  ]
+}
