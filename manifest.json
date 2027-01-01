@@ -1,7 +1,8 @@
 {
-  "version": "26.2.1",
-  "updated_at": "2026-12-31 23:00",
-  "notes": "Bo 56 Mod Chuan 26.2 + JEI 15 Mon Tet 3D + Font Viet Bitmap + Ao Dai Ultra HD + Phao Nem Tet!",
+  "version": "26.2.2",
+  "updated_at": "2027-01-01 13:00",
+  "mod_count": 56,
+  "notes": "Fix dong bo nhac thoi gian thuc 12A3 Music Studio (vao sau khop dung giay + tu dung khi het bai)!",
   "server_name": "✦ SERVER 12A3 TẾT 26.2 ✦",
   "server_ip": "stallion-underfoot.tun.ply.gg",
   "minecraft_version": "26.2",
@@ -40,8 +41,8 @@
     },
     {
       "file": "[TV_NHAC]_Nhac12A3_LiquidGlass_2.0.0_26.2.jar",
-      "sha1": "c2a6129cdeed61a3760e147f730c44119df9a5d8",
-      "size": 141347,
+      "sha1": "6109d916eb4fae44325960a505e9a140ef1fd254",
+      "size": 143157,
       "url": "https://raw.githubusercontent.com/quangtuan1207/server-12a3-26-2/main/mods/TV_NHAC_Nhac12A3_LiquidGlass_2.0.0_26.2.jar"
     }
   ],
