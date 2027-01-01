@@ -1,8 +1,8 @@
 {
-  "version": "26.2.4",
-  "updated_at": "2027-01-01 13:25",
+  "version": "26.2.5",
+  "updated_at": "2027-01-01 14:20",
   "mod_count": 56,
-  "notes": "Dong bo nhac thoi gian thuc + Freecam chup anh (chan xuyen tuong & soi hang)!",
+  "notes": "Xi Dach keo nan & lat tung la hoi hop + Fix /lixi + Freecam chong soi hang + Dong bo nhac!",
   "server_name": "✦ SERVER 12A3 TẾT 26.2 ✦",
   "server_ip": "stallion-underfoot.tun.ply.gg",
   "minecraft_version": "26.2",
@@ -29,8 +29,8 @@
     },
     {
       "file": "[TIEN_ICH]_DoDenNangCap12A3_2.0.0_26.2.jar",
-      "sha1": "71fb3e22833fde4cf31262dc51e4b618984c4faa",
-      "size": 1117392,
+      "sha1": "95d6af525185d8e57451f63b1560cd6f76e3cf25",
+      "size": 1119254,
       "url": "https://raw.githubusercontent.com/quangtuan1207/server-12a3-26-2/main/mods/TIEN_ICH_DoDenNangCap12A3_2.0.0_26.2.jar"
     },
     {
