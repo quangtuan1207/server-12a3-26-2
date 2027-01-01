@@ -1,8 +1,8 @@
 {
-  "version": "26.2.2",
-  "updated_at": "2027-01-01 13:00",
-  "mod_count": 56,
-  "notes": "Fix dong bo nhac thoi gian thuc 12A3 Music Studio (vao sau khop dung giay + tu dung khi het bai)!",
+  "version": "26.2.3",
+  "updated_at": "2027-01-01 13:15",
+  "mod_count": 55,
+  "notes": "Dong bo nhac thoi gian thuc + Anti-Freecam chong soi hang!",
   "server_name": "✦ SERVER 12A3 TẾT 26.2 ✦",
   "server_ip": "stallion-underfoot.tun.ply.gg",
   "minecraft_version": "26.2",
@@ -29,8 +29,8 @@
     },
     {
       "file": "[TIEN_ICH]_DoDenNangCap12A3_2.0.0_26.2.jar",
-      "sha1": "1349df468b5ee1bc5ba8b6d255e087e540bca26d",
-      "size": 1114931,
+      "sha1": "63122f61f194862531b022f6951e20d6a6f04c87",
+      "size": 1116204,
       "url": "https://raw.githubusercontent.com/quangtuan1207/server-12a3-26-2/main/mods/TIEN_ICH_DoDenNangCap12A3_2.0.0_26.2.jar"
     },
     {
@@ -47,6 +47,7 @@
     }
   ],
   "remove_mods": [
-    "[CLIENT]_HoldMyItems_HoldMyItems-6.0.1-fabric-mc26.2.jar"
+    "[CLIENT]_HoldMyItems_HoldMyItems-6.0.1-fabric-mc26.2.jar",
+    "[TIEN_ICH]_Freecam_freecam-fabric-1.6.1+mc26.2.jar"
   ]
 }
